@@ -1,0 +1,32 @@
+{
+  "deepseek": {
+    "apiKey": "sk-xxxxxx",
+    "baseURL": "https://api.deepseek.com/v1",
+    "model": "deepseek-coder",
+    "enabled": true
+  },
+  "doubao": {
+    "apiKey": "sk-xxxxxx",
+    "baseURL": "https://ark.cn-beijing.volces.com.cn/api",
+    "model": "doubao-pro-32k",
+    "enabled": true
+  },
+  "minimax": {
+    "apiKey": "xxxxxx",
+    "baseURL": "https://api.minimax.chat/v1",
+    "model": "abab6.5s-chat",
+    "enabled": true
+  },
+  "openai": {
+    "apiKey": "sk-xxxxxx",
+    "baseURL": "https://api.openai.com/v1",
+    "model": "gpt-4",
+    "enabled": false
+  },
+  "qwen": {
+    "apiKey": "sk-xxxxxx",
+    "baseURL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "model": "qwen-coder-plus",
+    "enabled": true
+  }
+}
